@@ -1,7 +1,7 @@
 <archimate:ArchimateDiagramModel
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xmlns:archimate="http://www.archimatetool.com/archimate"
-    name="Default View"
+    name="Technology View"
     id="id-4bd5155be1144577bdedd4f11a697c15">
   <children
       xsi:type="archimate:DiagramModelGroup"
@@ -9,10 +9,10 @@
       name="Technology Service Layer"
       textAlignment="1">
     <bounds
-        x="371"
-        y="83"
-        width="672"
-        height="168"/>
+        x="336"
+        y="144"
+        width="601"
+        height="134"/>
   </children>
   <children
       xsi:type="archimate:DiagramModelGroup"
@@ -22,8 +22,20 @@
     <bounds
         x="264"
         y="312"
-        width="923"
-        height="480"/>
+        width="877"
+        height="385"/>
+    <children
+        xsi:type="archimate:DiagramModelArchimateObject"
+        id="id-eca0575773634387b17da6d723025734">
+      <bounds
+          x="96"
+          y="312"
+          width="156"
+          height="60"/>
+      <archimateElement
+          xsi:type="archimate:Equipment"
+          href="Equipment_id-d384d0b3c3504085ab80c1880614d843.xml#id-d384d0b3c3504085ab80c1880614d843"/>
+    </children>
   </children>
   <children
       xsi:type="archimate:DiagramModelGroup"
@@ -51,8 +63,8 @@
       xsi:type="archimate:DiagramModelArchimateObject"
       id="id-50636140a69845f5ae2a5fa49f70d80e">
     <bounds
-        x="450"
-        y="132"
+        x="373"
+        y="193"
         width="168"
         height="60"/>
     <archimateElement
@@ -64,8 +76,8 @@
       id="id-d8f679fc584148ee8a5e0f9b5966c196"
       targetConnections="id-90c97e0c695e4e9c8dfb3a64a3cc61f4">
     <bounds
-        x="642"
-        y="132"
+        x="565"
+        y="193"
         width="168"
         height="60"/>
     <archimateElement
@@ -76,8 +88,8 @@
       xsi:type="archimate:DiagramModelArchimateObject"
       id="id-ad469ef9e02a416cb3f6f83a2d2a48d9">
     <bounds
-        x="822"
-        y="132"
+        x="745"
+        y="193"
         width="168"
         height="60"/>
     <archimateElement
@@ -113,6 +125,11 @@
         id="id-90c97e0c695e4e9c8dfb3a64a3cc61f4"
         source="id-42d368d3610142efbffcd86df2576f94"
         target="id-d8f679fc584148ee8a5e0f9b5966c196">
+      <bendpoints
+          startX="6"
+          startY="-114"
+          endX="-13"
+          endY="89"/>
       <archimateRelationship
           xsi:type="archimate:AssignmentRelationship"
           href="AssignmentRelationship_id-9d72d58f68784a3999bde460466ccca4.xml#id-9d72d58f68784a3999bde460466ccca4"/>
@@ -162,17 +179,5 @@
     <archimateElement
         xsi:type="archimate:Equipment"
         href="Equipment_id-6e9dfe05a15a4bbcb35d2a581304af54.xml#id-6e9dfe05a15a4bbcb35d2a581304af54"/>
-  </children>
-  <children
-      xsi:type="archimate:DiagramModelArchimateObject"
-      id="id-eca0575773634387b17da6d723025734">
-    <bounds
-        x="360"
-        y="684"
-        width="156"
-        height="60"/>
-    <archimateElement
-        xsi:type="archimate:Equipment"
-        href="Equipment_id-d384d0b3c3504085ab80c1880614d843.xml#id-d384d0b3c3504085ab80c1880614d843"/>
   </children>
 </archimate:ArchimateDiagramModel>
