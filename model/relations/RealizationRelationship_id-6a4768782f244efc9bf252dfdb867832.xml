@@ -4,9 +4,9 @@
     name="Flow Replication"
     id="id-6a4768782f244efc9bf252dfdb867832">
   <source
-      xsi:type="archimate:Equipment"
-      href="Equipment_id-8afd533c056d4ed49a2082024d7de19b.xml#id-8afd533c056d4ed49a2082024d7de19b"/>
+      xsi:type="archimate:Grouping"
+      href="Grouping_id-c52768ed01de4982bed4d80da21e6579.xml#id-c52768ed01de4982bed4d80da21e6579"/>
   <target
-      xsi:type="archimate:Equipment"
-      href="Equipment_id-6e9dfe05a15a4bbcb35d2a581304af54.xml#id-6e9dfe05a15a4bbcb35d2a581304af54"/>
+      xsi:type="archimate:Grouping"
+      href="Grouping_id-e876179a759c4443ac2410bf9be6e6dc.xml#id-e876179a759c4443ac2410bf9be6e6dc"/>
 </archimate:RealizationRelationship>
