@@ -1,0 +1,12 @@
+<archimate:ServingRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Provide Payment Switches Licenses"
+    id="id-c1532bb400d44a13a0a2f68ca2a1a0da">
+  <source
+      xsi:type="archimate:BusinessActor"
+      href="BusinessActor_id-f5d0fafc214d4fa3912927a4848bfa7c.xml#id-f5d0fafc214d4fa3912927a4848bfa7c"/>
+  <target
+      xsi:type="archimate:BusinessService"
+      href="BusinessService_id-2e40201c35d343abb320736d3ac3b86b.xml#id-2e40201c35d343abb320736d3ac3b86b"/>
+</archimate:ServingRelationship>
