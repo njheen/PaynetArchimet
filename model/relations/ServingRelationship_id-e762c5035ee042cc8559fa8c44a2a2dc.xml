@@ -1,0 +1,12 @@
+<archimate:ServingRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Provide Payment Switches Service"
+    id="id-e762c5035ee042cc8559fa8c44a2a2dc">
+  <source
+      xsi:type="archimate:Grouping"
+      href="Grouping_id-39aec911032349ed8951ffdbfc603d30.xml#id-39aec911032349ed8951ffdbfc603d30"/>
+  <target
+      xsi:type="archimate:Grouping"
+      href="Grouping_id-5eb9296529974c7da346ea0e410c55cb.xml#id-5eb9296529974c7da346ea0e410c55cb"/>
+</archimate:ServingRelationship>

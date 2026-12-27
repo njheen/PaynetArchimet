@@ -1,0 +1,12 @@
+<archimate:RealizationRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Flow Replication"
+    id="id-8fc844e2c83a4d9bb3bd9100a4d61f4a">
+  <source
+      xsi:type="archimate:Grouping"
+      href="Grouping_id-99e2170826bd4bd6b3a0eaefb66cb9a5.xml#id-99e2170826bd4bd6b3a0eaefb66cb9a5"/>
+  <target
+      xsi:type="archimate:Grouping"
+      href="Grouping_id-0d28394d99664772ab1147b338b94fe6.xml#id-0d28394d99664772ab1147b338b94fe6"/>
+</archimate:RealizationRelationship>
